@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim a business page | Remoed St. Louis</title>
+<link rel="stylesheet" href="../../remoed.css">
+
+<script src="../../example-frame.js"></script>
+</head>
+<body>
+<header class="rm-top-nav"><div class="rm-top-nav-inner"><a class="rm-top-nav-heading" href="hub.html"><img src="../../logo.png" alt="">Remoed</a></div></header>
+<main class="rm-page rm-stack" data-gap="lg">
+<div class="rm-stack" data-gap="sm"><h1>Claim a business page</h1><p>Add your own details beside the public records. A person checks every claim.</p></div>
+    <p id="missing" hidden="">Start from the business's page. <a href="contractors.html">Find it here</a></p>
+    <form id="form" method="post" class="rm-card rm-stack">
+      <p class="rm-supporting">This claim is for the business you were just looking at.</p>
+      <div class="rm-field"><label class="rm-field-label" for="f-relation">Who are you?</label><select class="rm-selector" id="f-relation" name="relation"><option value="owner">I own the business</option><option value="employee">I work there</option><option value="agent">I handle its marketing or office</option></select></div>
+      <div class="rm-form-layout"><div class="rm-field"><label class="rm-field-label" for="f-name">Your name</label><input class="rm-text-input" id="f-name" name="name" required="" maxlength="120" autocomplete="name"></div><div class="rm-field"><label class="rm-field-label" for="f-email">Email</label><p class="rm-field-description" id="f-email-help">An address at the business's own website helps us check faster.</p><input class="rm-text-input" id="f-email" name="email" aria-describedby="f-email-help" type="email" maxlength="200" autocomplete="email"></div><div class="rm-field"><label class="rm-field-label" for="f-phone">Mobile number <span class="rm-field-optional">(optional)</span></label><input class="rm-text-input" id="f-phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div></div><div class="rm-field"><label class="rm-field-label" for="f-note">How can we check this? <span class="rm-field-optional">(optional)</span></label><p class="rm-field-description" id="f-note-help">For example, your role or a public listing that names you. Leave out license and account numbers.</p><textarea class="rm-text-area" id="f-note" name="note" aria-describedby="f-note-help" maxlength="1000"></textarea></div><fieldset class="rm-consent rm-checkbox-list"><legend class="rm-supporting">Tick what you agree to.</legend><label class="rm-checkbox-input"><input type="checkbox" name="consents" value="business_profile"><span>I may speak for this business. Remoed may keep my name and contact details to check that, but won't publish them. Remoed may show what I add for the business to anyone, marked as provided by the business.</span></label></fieldset><div class="rm-actions"><button class="rm-button" data-variant="primary" type="submit">Send claim</button></div>
+    </form><div id="out" class="rm-stack" aria-live="polite"></div>
+</main>
+
+
+
+</body></html>

@@ -327,11 +327,17 @@ a { color: var(--color-text-accent); text-underline-offset: 0.15em; }
 .rm-top-nav-heading { display: inline-flex; align-items: center; gap: var(--spacing-2); min-height: 2.75rem; margin-inline-end: auto; color: inherit; font-size: var(--font-size-lg); font-weight: var(--font-weight-bold); text-decoration: none; }
 .rm-top-nav-heading img { width: 2.5rem; height: 2.5rem; border-radius: var(--radius-element); }
 .rm-top-nav nav { min-width: 0; max-width: 100%; }
-.rm-top-nav-items { display: flex; gap: var(--spacing-5); margin: 0; padding: 0; list-style: none; overflow-x: auto; }
+.rm-top-nav-items { display: flex; flex-wrap: wrap; gap: 0 var(--spacing-5); margin: 0; padding: 0; list-style: none; }
 .rm-top-nav-item { display: flex; align-items: center; min-height: 2.75rem; color: inherit; font-weight: var(--font-weight-medium); text-decoration: none; white-space: nowrap; border-block: 3px solid transparent; }
 .rm-top-nav-item:hover { text-decoration: underline; }
 .rm-top-nav-item[aria-current="page"] { border-bottom-color: currentColor; }
 .rm-top-nav :focus-visible { outline-color: var(--remoed-on-brand); outline-offset: -3px; }
+/* On a phone the links get their own full-width row, a size smaller. Any that still don't fit wrap, so none is cut off. */
+@media (max-width: 30rem) {
+  .rm-top-nav nav { flex: 1 1 100%; }
+  .rm-top-nav-items { justify-content: space-between; column-gap: var(--spacing-3); }
+  .rm-top-nav-item { font-size: var(--text-supporting-size); }
+}
 
 /* Card */
 .rm-card { min-width: 0; padding: var(--spacing-5); background: var(--color-background-card); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-container); }

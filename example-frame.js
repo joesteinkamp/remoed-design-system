@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
     event.preventDefault();
     const route = link.dataset.route;
     showNotice(route
-      ? `Static design preview — "${route}" is not included in the 25 example snapshots.`
+      ? `Static design preview — "${route}" is not included in the 29 example snapshots.`
       : 'Static design preview — this route is disabled in the doc site.');
   });
   postHeight();

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim a home | Remoed St. Louis</title>
+<link rel="stylesheet" href="../../remoed.css">
+
+<script src="../../example-frame.js"></script>
+</head>
+<body>
+<header class="rm-top-nav"><div class="rm-top-nav-inner"><a class="rm-top-nav-heading" href="hub.html"><img src="../../logo.png" alt="">Remoed</a></div></header>
+<main class="rm-page rm-stack" data-gap="lg">
+<div class="rm-stack" data-gap="sm"><h1>Claim a home</h1><p>Keep its equipment, repairs and receipts in one private place. A person checks every claim.</p></div>
+    <form id="form" method="post" class="rm-card rm-stack">
+      <p id="came" class="rm-supporting">This claim is for the home you were just looking at.</p>
+      <div id="where" hidden=""><div class="rm-form-layout"><div class="rm-field"><label class="rm-field-label" for="f-address">Home address</label><input class="rm-text-input" id="f-address" name="address" maxlength="200" autocomplete="street-address"></div><div class="rm-field"><label class="rm-field-label" for="f-zip_code">ZIP code <span class="rm-field-optional">(optional)</span></label><input class="rm-text-input" id="f-zip_code" name="zip_code" pattern="\d{5}" inputmode="numeric"></div></div></div>
+      <div class="rm-field"><label class="rm-field-label" for="f-relation">Who are you?</label><select class="rm-selector" id="f-relation" name="relation"><option value="owner">I own it and live there</option><option value="landlord">I own it and rent it out</option><option value="property_manager">I manage it for the owner</option><option value="buyer">I'm buying it</option></select></div>
+      <div class="rm-form-layout"><div class="rm-field"><label class="rm-field-label" for="f-name">Your name</label><input class="rm-text-input" id="f-name" name="name" required="" maxlength="120" autocomplete="name"></div><div class="rm-field"><label class="rm-field-label" for="f-email">Email</label><input class="rm-text-input" id="f-email" name="email" type="email" maxlength="200" autocomplete="email"></div><div class="rm-field"><label class="rm-field-label" for="f-phone">Mobile number <span class="rm-field-optional">(optional)</span></label><input class="rm-text-input" id="f-phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div></div><div class="rm-field"><label class="rm-field-label" for="f-note">How can we check this? <span class="rm-field-optional">(optional)</span></label><p class="rm-field-description" id="f-note-help">For example, the name on the deed or the date you closed. Leave out account numbers.</p><textarea class="rm-text-area" id="f-note" name="note" aria-describedby="f-note-help" maxlength="1000"></textarea></div><fieldset class="rm-consent rm-checkbox-list"><legend class="rm-supporting">Tick what you agree to.</legend><label class="rm-checkbox-input"><input type="checkbox" name="consents" value="home_vault"><span>I own this home, am buying it, or may act for its owner. Remoed may keep my name and contact details to check that, and keep what I add to this home's private file. Anyone with my private link can see the file. Remoed won't use it in averages, sell it, or show it to anyone outside Remoed.</span></label></fieldset><div class="rm-actions"><button class="rm-button" data-variant="primary" type="submit">Send claim</button></div>
+    </form><div id="out" class="rm-stack" aria-live="polite"></div>
+</main>
+
+
+
+</body></html>

@@ -6,7 +6,7 @@
 <body><header class="rm-top-nav"><div class="rm-top-nav-inner"><a class="rm-top-nav-heading" href="../index.html"><img src="../logo.png" alt="">Remoed design system</a>
 <button class="rm-button docs-theme" data-size="sm" id="docs-theme" type="button" hidden></button></div></header>
 <div class="docs docs-wide"><nav aria-label="Design system"><details class="docs-menu" open><summary>All pages</summary><div><h2>Start here</h2><ul><li><a href="../index.html">Guidelines</a></li><li><a href="../using.html">Use it in a page</a></li></ul>
-<h2>System in action</h2><ul><li><a href="../examples/index.html" aria-current="page">All 25 screens</a></li><li><a href="../examples/hub.html">Home Hub</a></li><li><a href="../examples/contractors.html">Contractor Directory</a></li><li><a href="../examples/contractor-profile.html">Contractor Profile</a></li><li><a href="../examples/house-profile.html">House Profile</a></li><li><a href="../examples/bids-owner.html">Owner Bid View</a></li></ul>
+<h2>System in action</h2><ul><li><a href="../examples/index.html" aria-current="page">All 29 screens</a></li><li><a href="../examples/hub.html">Home Hub</a></li><li><a href="../examples/contractors.html">Contractor Directory</a></li><li><a href="../examples/contractor-profile.html">Contractor Profile</a></li><li><a href="../examples/contractor-manage.html">Business Console</a></li><li><a href="../examples/house-profile.html">House Profile</a></li><li><a href="../examples/home-vault.html">Private Home Vault</a></li><li><a href="../examples/bids-owner.html">Owner Bid View</a></li></ul>
 <h2>Tokens</h2><ul><li><a href="../colour.html">Colour</a></li><li><a href="../type.html">Type</a></li><li><a href="../spacing.html">Spacing and size</a></li></ul>
 <h2>Page</h2><ul><li><a href="../components/top-nav.html">TopNav</a></li><li><a href="../components/card.html">Card</a></li><li><a href="../components/collapsible.html">Collapsible</a></li></ul>
 <h2>Forms</h2><ul><li><a href="../components/button.html">Button</a></li><li><a href="../components/field.html">Field</a></li><li><a href="../components/file-input.html">FileInput</a></li><li><a href="../components/dropzone.html">Dropzone</a></li><li><a href="../components/checkbox-input.html">CheckboxInput</a></li><li><a href="../components/consent-list.html">ConsentList</a></li></ul>
@@ -44,7 +44,7 @@
 </div></article>
 <article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
 <div class="rm-stack" data-gap="sm">
-  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">8 components</span></div>
+  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">10 components</span></div>
   <h2><a href="rate-my-quote-result.html">Quote Audit Result</a></h2>
   <p class="rm-supporting"><code>/rate-my-quote</code></p>
   <p>Audited $2,450 water heater quote vs. St. Louis benchmarks.</p>
@@ -66,10 +66,10 @@
 </div></article>
 <article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
 <div class="rm-stack" data-gap="sm">
-  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">6 components</span></div>
+  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">7 components</span></div>
   <h2><a href="contractor-profile.html">Contractor Profile</a></h2>
-  <p class="rm-supporting"><code>/contractor/archway-plumbing-llc?zip_code=63109</code></p>
-  <p>Dossier with permits, license list, links, self-reported rating &amp; hide form.</p>
+  <p class="rm-supporting"><code>/contractor/archway-plumbing?zip_code=63109</code></p>
+  <p>Dossier with Hold-Up score, the verified business's own details, permits, license list, links &amp; hide form.</p>
 </div>
 <div class="docs-ex-card-foot">
   <a class="rm-button" data-variant="primary" data-size="sm" href="contractor-profile.html">Inspect</a>
@@ -96,6 +96,50 @@
 <div class="docs-ex-card-foot">
   <a class="rm-button" data-variant="primary" data-size="sm" href="house-profile.html">Inspect</a>
   <a class="rm-button" data-size="sm" href="raw/house-profile.html">Full page</a>
+</div></article>
+<article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
+<div class="rm-stack" data-gap="sm">
+  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">6 components</span></div>
+  <h2><a href="claim-home.html">Claim a Home</a></h2>
+  <p class="rm-supporting"><code>/claim-home?home=stl_city-5651-nottingham</code></p>
+  <p>Ownership claim form opened from a house profile.</p>
+</div>
+<div class="docs-ex-card-foot">
+  <a class="rm-button" data-variant="primary" data-size="sm" href="claim-home.html">Inspect</a>
+  <a class="rm-button" data-size="sm" href="raw/claim-home.html">Full page</a>
+</div></article>
+<article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
+<div class="rm-stack" data-gap="sm">
+  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">8 components</span></div>
+  <h2><a href="home-vault.html">Private Home Vault</a></h2>
+  <p class="rm-supporting"><code>/home-vault/{home_claim}</code></p>
+  <p>Verified owner's private file: equipment, repairs, notes, public records &amp; page control.</p>
+</div>
+<div class="docs-ex-card-foot">
+  <a class="rm-button" data-variant="primary" data-size="sm" href="home-vault.html">Inspect</a>
+  <a class="rm-button" data-size="sm" href="raw/home-vault.html">Full page</a>
+</div></article>
+<article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
+<div class="rm-stack" data-gap="sm">
+  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">6 components</span></div>
+  <h2><a href="claim-business.html">Claim a Business</a></h2>
+  <p class="rm-supporting"><code>/claim-business?business=archway-plumbing</code></p>
+  <p>Business page claim form opened from a contractor profile.</p>
+</div>
+<div class="docs-ex-card-foot">
+  <a class="rm-button" data-variant="primary" data-size="sm" href="claim-business.html">Inspect</a>
+  <a class="rm-button" data-size="sm" href="raw/claim-business.html">Full page</a>
+</div></article>
+<article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
+<div class="rm-stack" data-gap="sm">
+  <div class="docs-chips-row"><span class="rm-badge">Home &amp; Directories</span><span class="rm-supporting">9 components</span></div>
+  <h2><a href="contractor-manage.html">Business Console</a></h2>
+  <p class="rm-supporting"><code>/contractor-manage/{business_claim}</code></p>
+  <p>Verified business's console: live facts, reviewed words &amp; links, and page control.</p>
+</div>
+<div class="docs-ex-card-foot">
+  <a class="rm-button" data-variant="primary" data-size="sm" href="contractor-manage.html">Inspect</a>
+  <a class="rm-button" data-size="sm" href="raw/contractor-manage.html">Full page</a>
 </div></article>
 <article class="docs-ex-card" data-pillar-card="Home &amp; Directories">
 <div class="rm-stack" data-gap="sm">
