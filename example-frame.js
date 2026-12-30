@@ -1,17 +1,17 @@
 // Theme sync and safe static preview behavior for embedded example frames.
 const root = document.documentElement;
-const stored = () => { try { return localStorage.getItem('remoed-theme'); } catch { return null; } };
+const stored = () => { try { return localStorage.getItem('ivwork-theme') ?? localStorage.getItem('remoed-theme'); } catch { return null; } };
 if (stored()) root.dataset.theme = stored();
 
 function postHeight() {
   if (window.parent === window) return;
   const h = Math.max(document.documentElement.scrollHeight, document.body ? document.body.scrollHeight : 0);
-  try { window.parent.postMessage({type: 'remoed-height', height: h}, '*'); } catch { /* ignore */ }
+  try { window.parent.postMessage({type: 'ivwork-height', height: h}, '*'); } catch { /* ignore */ }
 }
 
 window.addEventListener('message', (event) => {
   const data = event.data;
-  if (!data || typeof data !== 'object' || data.type !== 'remoed-theme') return;
+  if (!data || typeof data !== 'object' || data.type !== 'ivwork-theme') return;
   if (data.theme === 'light' || data.theme === 'dark') root.dataset.theme = data.theme;
   else delete root.dataset.theme;
 });

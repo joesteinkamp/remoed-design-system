@@ -1,18 +1,18 @@
 // Light or dark, remembered between pages. Runs in <head> so a page never flashes the wrong one.
 const root = document.documentElement;
-const stored = () => { try { return localStorage.getItem('remoed-theme'); } catch { return null; } };
+const stored = () => { try { return localStorage.getItem('ivwork-theme') ?? localStorage.getItem('remoed-theme'); } catch { return null; } };
 if (stored()) root.dataset.theme = stored();
 
 function syncFrames() {
   const theme = root.dataset.theme || '';
   for (const frame of document.querySelectorAll('iframe.docs-preview-frame')) {
-    try { frame.contentWindow?.postMessage({type: 'remoed-theme', theme}, '*'); } catch { /* ignore */ }
+    try { frame.contentWindow?.postMessage({type: 'ivwork-theme', theme}, '*'); } catch { /* ignore */ }
   }
 }
 
 window.addEventListener('message', (event) => {
   const data = event.data;
-  if (!data || typeof data !== 'object' || data.type !== 'remoed-height') return;
+  if (!data || typeof data !== 'object' || data.type !== 'ivwork-height') return;
   const h = Math.min(2600, Math.max(640, Math.round(Number(data.height) || 900)));
   for (const frame of document.querySelectorAll('iframe.docs-preview-frame')) {
     if (frame.contentWindow === event.source) frame.style.height = `${h}px`;
@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
   button.hidden = false;
   button.onclick = () => {
     root.dataset.theme = dark() ? 'light' : 'dark';
-    try { localStorage.setItem('remoed-theme', root.dataset.theme); } catch { /* not remembered */ }
+    try { localStorage.setItem('ivwork-theme', root.dataset.theme); } catch { /* not remembered */ }
     label();
     syncFrames();
   };
